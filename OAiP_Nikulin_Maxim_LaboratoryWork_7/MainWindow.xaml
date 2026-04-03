@@ -1,0 +1,60 @@
+﻿<Window x:Class="OAiP_Nikulin_Maxim_LaboratoryWork_7.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Лабораторная работа №7" Height="600" Width="900" Loaded="Window_Loaded">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="250"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <ScrollViewer Grid.Column="0" VerticalScrollBarVisibility="Auto">
+            <StackPanel Margin="10">
+                <TextBlock Text="Тип фигуры:" FontWeight="Bold" Margin="0,0,0,5"/>
+                <ComboBox x:Name="CmbFigureType" Margin="0,0,0,10">
+                    <ComboBoxItem Content="Прямоугольник" IsSelected="True"/>
+                    <ComboBoxItem Content="Квадрат"/>
+                    <ComboBoxItem Content="Эллипс"/>
+                    <ComboBoxItem Content="Окружность"/>
+                    <ComboBoxItem Content="Треугольник"/>
+                </ComboBox>
+
+                <TextBlock Text="Координаты (X, Y):" FontWeight="Bold" Margin="0,5,0,2"/>
+                <TextBox x:Name="TxtX" Margin="0,2" Text="50"/>
+                <TextBox x:Name="TxtY" Margin="0,2" Text="50"/>
+
+                <TextBlock Text="Размеры (Ширина, Высота):" FontWeight="Bold" Margin="0,10,0,2"/>
+                <TextBox x:Name="TxtW" Margin="0,2" Text="100"/>
+                <TextBox x:Name="TxtH" Margin="0,2" Text="80"/>
+
+                <Button Content="Добавить фигуру" Margin="0,15,0,5" Click="BtnAddFigure_Click"/>
+                <Button Content="Удалить выбранную фигуру" Margin="0,5" Click="BtnDeleteSelected_Click"/>
+                <TextBlock x:Name="TxtStatus" Text="Статус: Нет выбранной фигуры" Margin="0,10,0,0" FontStyle="Italic"/>
+                <Button Content="Очистить все" Margin="0,5" Click="BtnClear_Click"/>
+
+                <Separator Margin="0,15"/>
+
+                <TextBlock Text="Многоугольник:" FontWeight="Bold" Margin="0,10,0,5"/>
+                <TextBlock Text="Кол-во вершин:" Margin="0,2"/>
+                <TextBox x:Name="TxtPointCount" Margin="0,2" Text="3"/>
+
+                <TextBlock Text="Координаты точки:" Margin="0,10,0,2"/>
+                <TextBox x:Name="TxtPointX" Margin="0,2" Text="0"/>
+                <TextBox x:Name="TxtPointY" Margin="0,2" Text="0"/>
+                
+
+                <Button x:Name="BtnAddPoint" Content="Добавить точку" Margin="0,10,0,5" Click="BtnAddPoint_Click"/>
+                <Button x:Name="BtnDrawPolygon" Content="Нарисовать полигон" Margin="0,5" IsEnabled="False" Click="BtnDrawPolygon_Click"/>
+                <Button Content="Нарисовать грузовик" Margin="0,15,0,5" Click="BtnDrawTruck_Click"/>
+            </StackPanel>
+        </ScrollViewer>
+
+        <Border Grid.Column="1" Margin="10" BorderBrush="Black" BorderThickness="2" Background="White">
+            <Image x:Name="DrawingImage" 
+           Stretch="Uniform"
+           MouseDown="DrawingImage_MouseDown"
+           MouseMove="DrawingImage_MouseMove"
+           MouseUp="DrawingImage_MouseUp"/>
+        </Border>
+    </Grid>
+</Window>

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OAiP_Nikulin_Maxim_LaboratoryWork_7", "OAiP_Nikulin_Maxim_LaboratoryWork_7\OAiP_Nikulin_Maxim_LaboratoryWork_7.csproj", "{39925857-B3AF-4C65-B363-E3966F33D7EB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FigureLib", "FigureLib\FigureLib.csproj", "{D6FCCE7D-A0E0-4F6B-B847-47062E7AF77F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{39925857-B3AF-4C65-B363-E3966F33D7EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39925857-B3AF-4C65-B363-E3966F33D7EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39925857-B3AF-4C65-B363-E3966F33D7EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39925857-B3AF-4C65-B363-E3966F33D7EB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D6FCCE7D-A0E0-4F6B-B847-47062E7AF77F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6FCCE7D-A0E0-4F6B-B847-47062E7AF77F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6FCCE7D-A0E0-4F6B-B847-47062E7AF77F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6FCCE7D-A0E0-4F6B-B847-47062E7AF77F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FD5175E9-993B-460C-850F-5668D5029B1E}
+	EndGlobalSection
+EndGlobal
